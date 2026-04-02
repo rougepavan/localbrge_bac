@@ -1,8 +1,7 @@
-flask==2.3.3
-tensorflow==2.15.0
-pillow==10.2.0
-numpy==1.26.4
-transformers==4.40.0
-torch==2.2.2
-torchvision==0.17.2
-opencv-python
+Flask==3.0.0
+Flask-Cors==4.0.0
+mysql-connector-python==8.2.0
+Werkzeug==3.0.1
+python-dotenv==1.2.2
+waitress==3.0.2
+Jinja2==3.1.6
